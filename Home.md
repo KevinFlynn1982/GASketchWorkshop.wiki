@@ -21,11 +21,17 @@
 * http://www.sketchapp.com/plugins/
 * https://github.com/sketchplugins/plugin-directory
 
-#### Prototyping
+### Prototyping
 
 * InVisionApp: http://www.invisionapp.com/
 * MarvelApp: https://marvelapp.com/
 
-#### Resources
+### Resources
 
 * Sketch App Resources: http://www.sketchappsources.com/
+
+### Contact details
+
+* e: graeme.a.dearie@gmail.com
+* t: gadearie
+* li: https://www.linkedin.com/in/graemedearie
