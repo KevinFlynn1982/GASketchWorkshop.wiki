@@ -18,5 +18,7 @@
 
 #### Plugins
 
+* http://www.sketchapp.com/plugins/
+* https://github.com/sketchplugins/plugin-directory
 
 #### Resources
