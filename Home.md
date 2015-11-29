@@ -10,9 +10,10 @@
 
 #### UI Kits
 
-* iOS
-
-* Material Design
+* iOS: http://www.sketchappsources.com/free-source/802-ios8-ui-kit-sketch-freebie-resource.html
+* Bootstrap: http://bootstrapuikit.com/
+* Foundation: https://github.com/stephenway/sketch-foundation-kit
+* InVisionApp/iOS: http://www.sketchappsources.com/free-source/802-ios8-ui-kit-sketch-freebie-resource.html
 
 
 #### Plugins
