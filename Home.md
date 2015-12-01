@@ -30,6 +30,7 @@
 
 * Sketch App Resources: http://www.sketchappsources.com/
 * Sketch Mirror: https://itunes.apple.com/au/app/sketch-mirror/id677296955?mt=8
+* Sketch Blog: http://blog.sketchapp.com/
 
 ### Contact details
 
