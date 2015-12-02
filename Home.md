@@ -1,7 +1,7 @@
 ### Getting started
 
 * Sketch download: https://www.sketchapp.com/
-* GA Course exercises resources: http://tinyurl.com/oh8opdm
+* GA Course exercises resources: http://tinyurl.com/oh8opdm https://drive.google.com/folderview?id=0B4wRL0iyuITNT2FpVlBpU1cycUU&usp=sharing
 
 #### Icon Sets
 
