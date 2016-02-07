@@ -36,5 +36,5 @@
 ### Contact details
 
 * e: graeme.a.dearie@gmail.com
-* t: gadearie
+* t: www.twitter.com/gadearie
 * li: https://www.linkedin.com/in/graemedearie
