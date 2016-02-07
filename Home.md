@@ -4,7 +4,7 @@
 * InVisionApp: http://www.invisionapp.com/
 * GA Course exercises resources:
 
-#### UI Kits
+### UI Kits
 
 * Wireframes: http://www.sketchappsources.com/search_wireframe.html
 * iOS: http://www.sketchappsources.com/free-source/802-ios8-ui-kit-sketch-freebie-resource.html
