@@ -6,6 +6,7 @@
 
 #### UI Kits
 
+* Wireframes: http://www.sketchappsources.com/search_wireframe.html
 * iOS: http://www.sketchappsources.com/free-source/802-ios8-ui-kit-sketch-freebie-resource.html
 * Bootstrap: http://bootstrapuikit.com/
 * Foundation: https://github.com/stephenway/sketch-foundation-kit
@@ -26,6 +27,12 @@
 
 ### Other Prototyping Tools
 * MarvelApp: https://marvelapp.com/
+
+### Further Reading and Examples
+* http://www.creativebloq.com/wireframes/how-design-low-fi-wireframe-91516934
+* https://en.wikipedia.org/wiki/Website_wireframe
+* https://dribbble.com/search?q=wireframe
+* https://www.behance.net/
 
 ### Contact details
 
