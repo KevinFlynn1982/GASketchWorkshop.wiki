@@ -2,7 +2,7 @@
 
 * Sketch download: https://www.sketchapp.com/
 * InVisionApp: http://www.invisionapp.com/
-* GA Course exercises resources:
+* GA Course exercises resources: http://tinyurl.com/jfzjyrz
 
 ### UI Kits
 
