@@ -11,10 +11,7 @@
 * Foundation: https://github.com/stephenway/sketch-foundation-kit
 * InVisionApp/iOS: http://www.sketchappsources.com/free-source/802-ios8-ui-kit-sketch-freebie-resource.html
 
-### Other Prototyping
-* MarvelApp: https://marvelapp.com/
-
-#### Sketch Plugins
+### Sketch Plugins
 
 * http://www.sketchapp.com/plugins/
 * https://github.com/sketchplugins/plugin-directory
@@ -26,6 +23,9 @@
 * Sketch Blog: http://blog.sketchapp.com/
 * InVisionApp Blog (Sketch): http://blog.invisionapp.com/category/design-resources/
 * Subtraction.com Tools Survey: http://tools.subtraction.com/interface-design.html
+
+### Other Prototyping Tools
+* MarvelApp: https://marvelapp.com/
 
 ### Contact details
 
